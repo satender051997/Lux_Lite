@@ -1,0 +1,676 @@
+panel,true,predicted,percent
+"Clean, plain pipeline",Adjectives,Adjectives,91.89
+"Clean, plain pipeline",Adjectives,Animals,0.0
+"Clean, plain pipeline",Adjectives,Clothes,0.0
+"Clean, plain pipeline",Adjectives,Colours,1.35
+"Clean, plain pipeline",Adjectives,Days and Time,0.68
+"Clean, plain pipeline",Adjectives,Electronics,0.68
+"Clean, plain pipeline",Adjectives,Greetings,0.0
+"Clean, plain pipeline",Adjectives,Home,0.0
+"Clean, plain pipeline",Adjectives,Jobs,0.0
+"Clean, plain pipeline",Adjectives,Means of Transportation,0.0
+"Clean, plain pipeline",Adjectives,People,2.03
+"Clean, plain pipeline",Adjectives,Places,1.35
+"Clean, plain pipeline",Adjectives,Pronouns,0.0
+"Clean, plain pipeline",Adjectives,Seasons,0.68
+"Clean, plain pipeline",Adjectives,Society,1.35
+"Clean, plain pipeline",Animals,Adjectives,3.12
+"Clean, plain pipeline",Animals,Animals,96.88
+"Clean, plain pipeline",Animals,Clothes,0.0
+"Clean, plain pipeline",Animals,Colours,0.0
+"Clean, plain pipeline",Animals,Days and Time,0.0
+"Clean, plain pipeline",Animals,Electronics,0.0
+"Clean, plain pipeline",Animals,Greetings,0.0
+"Clean, plain pipeline",Animals,Home,0.0
+"Clean, plain pipeline",Animals,Jobs,0.0
+"Clean, plain pipeline",Animals,Means of Transportation,0.0
+"Clean, plain pipeline",Animals,People,0.0
+"Clean, plain pipeline",Animals,Places,0.0
+"Clean, plain pipeline",Animals,Pronouns,0.0
+"Clean, plain pipeline",Animals,Seasons,0.0
+"Clean, plain pipeline",Animals,Society,0.0
+"Clean, plain pipeline",Clothes,Adjectives,0.0
+"Clean, plain pipeline",Clothes,Animals,0.0
+"Clean, plain pipeline",Clothes,Clothes,97.5
+"Clean, plain pipeline",Clothes,Colours,0.0
+"Clean, plain pipeline",Clothes,Days and Time,0.0
+"Clean, plain pipeline",Clothes,Electronics,0.0
+"Clean, plain pipeline",Clothes,Greetings,0.0
+"Clean, plain pipeline",Clothes,Home,0.0
+"Clean, plain pipeline",Clothes,Jobs,0.0
+"Clean, plain pipeline",Clothes,Means of Transportation,0.0
+"Clean, plain pipeline",Clothes,People,0.0
+"Clean, plain pipeline",Clothes,Places,0.0
+"Clean, plain pipeline",Clothes,Pronouns,0.0
+"Clean, plain pipeline",Clothes,Seasons,0.0
+"Clean, plain pipeline",Clothes,Society,2.5
+"Clean, plain pipeline",Colours,Adjectives,2.27
+"Clean, plain pipeline",Colours,Animals,0.0
+"Clean, plain pipeline",Colours,Clothes,0.0
+"Clean, plain pipeline",Colours,Colours,88.64
+"Clean, plain pipeline",Colours,Days and Time,4.55
+"Clean, plain pipeline",Colours,Electronics,0.0
+"Clean, plain pipeline",Colours,Greetings,4.55
+"Clean, plain pipeline",Colours,Home,0.0
+"Clean, plain pipeline",Colours,Jobs,0.0
+"Clean, plain pipeline",Colours,Means of Transportation,0.0
+"Clean, plain pipeline",Colours,People,0.0
+"Clean, plain pipeline",Colours,Places,0.0
+"Clean, plain pipeline",Colours,Pronouns,0.0
+"Clean, plain pipeline",Colours,Seasons,0.0
+"Clean, plain pipeline",Colours,Society,0.0
+"Clean, plain pipeline",Days and Time,Adjectives,0.0
+"Clean, plain pipeline",Days and Time,Animals,0.0
+"Clean, plain pipeline",Days and Time,Clothes,0.0
+"Clean, plain pipeline",Days and Time,Colours,0.0
+"Clean, plain pipeline",Days and Time,Days and Time,95.45
+"Clean, plain pipeline",Days and Time,Electronics,0.0
+"Clean, plain pipeline",Days and Time,Greetings,0.0
+"Clean, plain pipeline",Days and Time,Home,0.0
+"Clean, plain pipeline",Days and Time,Jobs,0.0
+"Clean, plain pipeline",Days and Time,Means of Transportation,0.0
+"Clean, plain pipeline",Days and Time,People,0.0
+"Clean, plain pipeline",Days and Time,Places,0.0
+"Clean, plain pipeline",Days and Time,Pronouns,0.0
+"Clean, plain pipeline",Days and Time,Seasons,0.0
+"Clean, plain pipeline",Days and Time,Society,4.55
+"Clean, plain pipeline",Electronics,Adjectives,0.0
+"Clean, plain pipeline",Electronics,Animals,0.0
+"Clean, plain pipeline",Electronics,Clothes,0.0
+"Clean, plain pipeline",Electronics,Colours,0.0
+"Clean, plain pipeline",Electronics,Days and Time,3.33
+"Clean, plain pipeline",Electronics,Electronics,93.33
+"Clean, plain pipeline",Electronics,Greetings,0.0
+"Clean, plain pipeline",Electronics,Home,3.33
+"Clean, plain pipeline",Electronics,Jobs,0.0
+"Clean, plain pipeline",Electronics,Means of Transportation,0.0
+"Clean, plain pipeline",Electronics,People,0.0
+"Clean, plain pipeline",Electronics,Places,0.0
+"Clean, plain pipeline",Electronics,Pronouns,0.0
+"Clean, plain pipeline",Electronics,Seasons,0.0
+"Clean, plain pipeline",Electronics,Society,0.0
+"Clean, plain pipeline",Greetings,Adjectives,0.0
+"Clean, plain pipeline",Greetings,Animals,0.0
+"Clean, plain pipeline",Greetings,Clothes,4.88
+"Clean, plain pipeline",Greetings,Colours,0.0
+"Clean, plain pipeline",Greetings,Days and Time,0.0
+"Clean, plain pipeline",Greetings,Electronics,0.0
+"Clean, plain pipeline",Greetings,Greetings,90.24
+"Clean, plain pipeline",Greetings,Home,2.44
+"Clean, plain pipeline",Greetings,Jobs,0.0
+"Clean, plain pipeline",Greetings,Means of Transportation,2.44
+"Clean, plain pipeline",Greetings,People,0.0
+"Clean, plain pipeline",Greetings,Places,0.0
+"Clean, plain pipeline",Greetings,Pronouns,0.0
+"Clean, plain pipeline",Greetings,Seasons,0.0
+"Clean, plain pipeline",Greetings,Society,0.0
+"Clean, plain pipeline",Home,Adjectives,4.94
+"Clean, plain pipeline",Home,Animals,0.0
+"Clean, plain pipeline",Home,Clothes,1.23
+"Clean, plain pipeline",Home,Colours,0.0
+"Clean, plain pipeline",Home,Days and Time,0.0
+"Clean, plain pipeline",Home,Electronics,0.0
+"Clean, plain pipeline",Home,Greetings,0.0
+"Clean, plain pipeline",Home,Home,92.59
+"Clean, plain pipeline",Home,Jobs,1.23
+"Clean, plain pipeline",Home,Means of Transportation,0.0
+"Clean, plain pipeline",Home,People,0.0
+"Clean, plain pipeline",Home,Places,0.0
+"Clean, plain pipeline",Home,Pronouns,0.0
+"Clean, plain pipeline",Home,Seasons,0.0
+"Clean, plain pipeline",Home,Society,0.0
+"Clean, plain pipeline",Jobs,Adjectives,0.0
+"Clean, plain pipeline",Jobs,Animals,0.0
+"Clean, plain pipeline",Jobs,Clothes,0.0
+"Clean, plain pipeline",Jobs,Colours,0.0
+"Clean, plain pipeline",Jobs,Days and Time,0.0
+"Clean, plain pipeline",Jobs,Electronics,0.0
+"Clean, plain pipeline",Jobs,Greetings,0.0
+"Clean, plain pipeline",Jobs,Home,2.08
+"Clean, plain pipeline",Jobs,Jobs,97.92
+"Clean, plain pipeline",Jobs,Means of Transportation,0.0
+"Clean, plain pipeline",Jobs,People,0.0
+"Clean, plain pipeline",Jobs,Places,0.0
+"Clean, plain pipeline",Jobs,Pronouns,0.0
+"Clean, plain pipeline",Jobs,Seasons,0.0
+"Clean, plain pipeline",Jobs,Society,0.0
+"Clean, plain pipeline",Means of Transportation,Adjectives,2.78
+"Clean, plain pipeline",Means of Transportation,Animals,2.78
+"Clean, plain pipeline",Means of Transportation,Clothes,0.0
+"Clean, plain pipeline",Means of Transportation,Colours,0.0
+"Clean, plain pipeline",Means of Transportation,Days and Time,0.0
+"Clean, plain pipeline",Means of Transportation,Electronics,0.0
+"Clean, plain pipeline",Means of Transportation,Greetings,0.0
+"Clean, plain pipeline",Means of Transportation,Home,0.0
+"Clean, plain pipeline",Means of Transportation,Jobs,0.0
+"Clean, plain pipeline",Means of Transportation,Means of Transportation,91.67
+"Clean, plain pipeline",Means of Transportation,People,0.0
+"Clean, plain pipeline",Means of Transportation,Places,0.0
+"Clean, plain pipeline",Means of Transportation,Pronouns,0.0
+"Clean, plain pipeline",Means of Transportation,Seasons,0.0
+"Clean, plain pipeline",Means of Transportation,Society,2.78
+"Clean, plain pipeline",People,Adjectives,4.95
+"Clean, plain pipeline",People,Animals,0.0
+"Clean, plain pipeline",People,Clothes,0.0
+"Clean, plain pipeline",People,Colours,0.99
+"Clean, plain pipeline",People,Days and Time,0.99
+"Clean, plain pipeline",People,Electronics,0.0
+"Clean, plain pipeline",People,Greetings,1.98
+"Clean, plain pipeline",People,Home,0.99
+"Clean, plain pipeline",People,Jobs,0.0
+"Clean, plain pipeline",People,Means of Transportation,0.0
+"Clean, plain pipeline",People,People,89.11
+"Clean, plain pipeline",People,Places,0.99
+"Clean, plain pipeline",People,Pronouns,0.0
+"Clean, plain pipeline",People,Seasons,0.0
+"Clean, plain pipeline",People,Society,0.0
+"Clean, plain pipeline",Places,Adjectives,1.35
+"Clean, plain pipeline",Places,Animals,0.0
+"Clean, plain pipeline",Places,Clothes,0.0
+"Clean, plain pipeline",Places,Colours,0.0
+"Clean, plain pipeline",Places,Days and Time,0.0
+"Clean, plain pipeline",Places,Electronics,0.0
+"Clean, plain pipeline",Places,Greetings,0.0
+"Clean, plain pipeline",Places,Home,1.35
+"Clean, plain pipeline",Places,Jobs,0.0
+"Clean, plain pipeline",Places,Means of Transportation,0.0
+"Clean, plain pipeline",Places,People,0.0
+"Clean, plain pipeline",Places,Places,97.3
+"Clean, plain pipeline",Places,Pronouns,0.0
+"Clean, plain pipeline",Places,Seasons,0.0
+"Clean, plain pipeline",Places,Society,0.0
+"Clean, plain pipeline",Pronouns,Adjectives,0.0
+"Clean, plain pipeline",Pronouns,Animals,0.0
+"Clean, plain pipeline",Pronouns,Clothes,0.0
+"Clean, plain pipeline",Pronouns,Colours,0.0
+"Clean, plain pipeline",Pronouns,Days and Time,3.12
+"Clean, plain pipeline",Pronouns,Electronics,3.12
+"Clean, plain pipeline",Pronouns,Greetings,0.0
+"Clean, plain pipeline",Pronouns,Home,0.0
+"Clean, plain pipeline",Pronouns,Jobs,0.0
+"Clean, plain pipeline",Pronouns,Means of Transportation,0.0
+"Clean, plain pipeline",Pronouns,People,3.12
+"Clean, plain pipeline",Pronouns,Places,0.0
+"Clean, plain pipeline",Pronouns,Pronouns,84.38
+"Clean, plain pipeline",Pronouns,Seasons,0.0
+"Clean, plain pipeline",Pronouns,Society,6.25
+"Clean, plain pipeline",Seasons,Adjectives,11.11
+"Clean, plain pipeline",Seasons,Animals,0.0
+"Clean, plain pipeline",Seasons,Clothes,0.0
+"Clean, plain pipeline",Seasons,Colours,0.0
+"Clean, plain pipeline",Seasons,Days and Time,0.0
+"Clean, plain pipeline",Seasons,Electronics,0.0
+"Clean, plain pipeline",Seasons,Greetings,0.0
+"Clean, plain pipeline",Seasons,Home,0.0
+"Clean, plain pipeline",Seasons,Jobs,0.0
+"Clean, plain pipeline",Seasons,Means of Transportation,0.0
+"Clean, plain pipeline",Seasons,People,0.0
+"Clean, plain pipeline",Seasons,Places,0.0
+"Clean, plain pipeline",Seasons,Pronouns,0.0
+"Clean, plain pipeline",Seasons,Seasons,88.89
+"Clean, plain pipeline",Seasons,Society,0.0
+"Clean, plain pipeline",Society,Adjectives,1.45
+"Clean, plain pipeline",Society,Animals,0.0
+"Clean, plain pipeline",Society,Clothes,0.0
+"Clean, plain pipeline",Society,Colours,0.0
+"Clean, plain pipeline",Society,Days and Time,0.0
+"Clean, plain pipeline",Society,Electronics,0.0
+"Clean, plain pipeline",Society,Greetings,0.0
+"Clean, plain pipeline",Society,Home,2.9
+"Clean, plain pipeline",Society,Jobs,0.0
+"Clean, plain pipeline",Society,Means of Transportation,1.45
+"Clean, plain pipeline",Society,People,0.0
+"Clean, plain pipeline",Society,Places,0.0
+"Clean, plain pipeline",Society,Pronouns,0.0
+"Clean, plain pipeline",Society,Seasons,0.0
+"Clean, plain pipeline",Society,Society,94.2
+"Backlight 2, plain pipeline",Adjectives,Adjectives,67.57
+"Backlight 2, plain pipeline",Adjectives,Animals,1.35
+"Backlight 2, plain pipeline",Adjectives,Clothes,1.35
+"Backlight 2, plain pipeline",Adjectives,Colours,6.08
+"Backlight 2, plain pipeline",Adjectives,Days and Time,4.73
+"Backlight 2, plain pipeline",Adjectives,Electronics,0.68
+"Backlight 2, plain pipeline",Adjectives,Greetings,1.35
+"Backlight 2, plain pipeline",Adjectives,Home,2.7
+"Backlight 2, plain pipeline",Adjectives,Jobs,1.35
+"Backlight 2, plain pipeline",Adjectives,Means of Transportation,1.35
+"Backlight 2, plain pipeline",Adjectives,People,2.03
+"Backlight 2, plain pipeline",Adjectives,Places,5.41
+"Backlight 2, plain pipeline",Adjectives,Pronouns,0.68
+"Backlight 2, plain pipeline",Adjectives,Seasons,0.68
+"Backlight 2, plain pipeline",Adjectives,Society,2.7
+"Backlight 2, plain pipeline",Animals,Adjectives,3.12
+"Backlight 2, plain pipeline",Animals,Animals,65.62
+"Backlight 2, plain pipeline",Animals,Clothes,0.0
+"Backlight 2, plain pipeline",Animals,Colours,12.5
+"Backlight 2, plain pipeline",Animals,Days and Time,6.25
+"Backlight 2, plain pipeline",Animals,Electronics,0.0
+"Backlight 2, plain pipeline",Animals,Greetings,0.0
+"Backlight 2, plain pipeline",Animals,Home,0.0
+"Backlight 2, plain pipeline",Animals,Jobs,3.12
+"Backlight 2, plain pipeline",Animals,Means of Transportation,3.12
+"Backlight 2, plain pipeline",Animals,People,0.0
+"Backlight 2, plain pipeline",Animals,Places,6.25
+"Backlight 2, plain pipeline",Animals,Pronouns,0.0
+"Backlight 2, plain pipeline",Animals,Seasons,0.0
+"Backlight 2, plain pipeline",Animals,Society,0.0
+"Backlight 2, plain pipeline",Clothes,Adjectives,7.5
+"Backlight 2, plain pipeline",Clothes,Animals,2.5
+"Backlight 2, plain pipeline",Clothes,Clothes,57.5
+"Backlight 2, plain pipeline",Clothes,Colours,2.5
+"Backlight 2, plain pipeline",Clothes,Days and Time,0.0
+"Backlight 2, plain pipeline",Clothes,Electronics,5.0
+"Backlight 2, plain pipeline",Clothes,Greetings,0.0
+"Backlight 2, plain pipeline",Clothes,Home,5.0
+"Backlight 2, plain pipeline",Clothes,Jobs,2.5
+"Backlight 2, plain pipeline",Clothes,Means of Transportation,5.0
+"Backlight 2, plain pipeline",Clothes,People,5.0
+"Backlight 2, plain pipeline",Clothes,Places,0.0
+"Backlight 2, plain pipeline",Clothes,Pronouns,2.5
+"Backlight 2, plain pipeline",Clothes,Seasons,0.0
+"Backlight 2, plain pipeline",Clothes,Society,5.0
+"Backlight 2, plain pipeline",Colours,Adjectives,2.27
+"Backlight 2, plain pipeline",Colours,Animals,0.0
+"Backlight 2, plain pipeline",Colours,Clothes,2.27
+"Backlight 2, plain pipeline",Colours,Colours,43.18
+"Backlight 2, plain pipeline",Colours,Days and Time,11.36
+"Backlight 2, plain pipeline",Colours,Electronics,4.55
+"Backlight 2, plain pipeline",Colours,Greetings,2.27
+"Backlight 2, plain pipeline",Colours,Home,4.55
+"Backlight 2, plain pipeline",Colours,Jobs,9.09
+"Backlight 2, plain pipeline",Colours,Means of Transportation,4.55
+"Backlight 2, plain pipeline",Colours,People,4.55
+"Backlight 2, plain pipeline",Colours,Places,4.55
+"Backlight 2, plain pipeline",Colours,Pronouns,4.55
+"Backlight 2, plain pipeline",Colours,Seasons,0.0
+"Backlight 2, plain pipeline",Colours,Society,2.27
+"Backlight 2, plain pipeline",Days and Time,Adjectives,9.09
+"Backlight 2, plain pipeline",Days and Time,Animals,0.0
+"Backlight 2, plain pipeline",Days and Time,Clothes,0.0
+"Backlight 2, plain pipeline",Days and Time,Colours,27.27
+"Backlight 2, plain pipeline",Days and Time,Days and Time,54.55
+"Backlight 2, plain pipeline",Days and Time,Electronics,0.0
+"Backlight 2, plain pipeline",Days and Time,Greetings,0.0
+"Backlight 2, plain pipeline",Days and Time,Home,0.0
+"Backlight 2, plain pipeline",Days and Time,Jobs,0.0
+"Backlight 2, plain pipeline",Days and Time,Means of Transportation,0.0
+"Backlight 2, plain pipeline",Days and Time,People,4.55
+"Backlight 2, plain pipeline",Days and Time,Places,0.0
+"Backlight 2, plain pipeline",Days and Time,Pronouns,4.55
+"Backlight 2, plain pipeline",Days and Time,Seasons,0.0
+"Backlight 2, plain pipeline",Days and Time,Society,0.0
+"Backlight 2, plain pipeline",Electronics,Adjectives,3.33
+"Backlight 2, plain pipeline",Electronics,Animals,3.33
+"Backlight 2, plain pipeline",Electronics,Clothes,0.0
+"Backlight 2, plain pipeline",Electronics,Colours,33.33
+"Backlight 2, plain pipeline",Electronics,Days and Time,0.0
+"Backlight 2, plain pipeline",Electronics,Electronics,46.67
+"Backlight 2, plain pipeline",Electronics,Greetings,0.0
+"Backlight 2, plain pipeline",Electronics,Home,0.0
+"Backlight 2, plain pipeline",Electronics,Jobs,0.0
+"Backlight 2, plain pipeline",Electronics,Means of Transportation,3.33
+"Backlight 2, plain pipeline",Electronics,People,0.0
+"Backlight 2, plain pipeline",Electronics,Places,3.33
+"Backlight 2, plain pipeline",Electronics,Pronouns,0.0
+"Backlight 2, plain pipeline",Electronics,Seasons,3.33
+"Backlight 2, plain pipeline",Electronics,Society,3.33
+"Backlight 2, plain pipeline",Greetings,Adjectives,0.0
+"Backlight 2, plain pipeline",Greetings,Animals,0.0
+"Backlight 2, plain pipeline",Greetings,Clothes,2.44
+"Backlight 2, plain pipeline",Greetings,Colours,14.63
+"Backlight 2, plain pipeline",Greetings,Days and Time,4.88
+"Backlight 2, plain pipeline",Greetings,Electronics,0.0
+"Backlight 2, plain pipeline",Greetings,Greetings,63.41
+"Backlight 2, plain pipeline",Greetings,Home,0.0
+"Backlight 2, plain pipeline",Greetings,Jobs,2.44
+"Backlight 2, plain pipeline",Greetings,Means of Transportation,2.44
+"Backlight 2, plain pipeline",Greetings,People,2.44
+"Backlight 2, plain pipeline",Greetings,Places,4.88
+"Backlight 2, plain pipeline",Greetings,Pronouns,0.0
+"Backlight 2, plain pipeline",Greetings,Seasons,0.0
+"Backlight 2, plain pipeline",Greetings,Society,2.44
+"Backlight 2, plain pipeline",Home,Adjectives,2.47
+"Backlight 2, plain pipeline",Home,Animals,1.23
+"Backlight 2, plain pipeline",Home,Clothes,0.0
+"Backlight 2, plain pipeline",Home,Colours,34.57
+"Backlight 2, plain pipeline",Home,Days and Time,3.7
+"Backlight 2, plain pipeline",Home,Electronics,0.0
+"Backlight 2, plain pipeline",Home,Greetings,2.47
+"Backlight 2, plain pipeline",Home,Home,40.74
+"Backlight 2, plain pipeline",Home,Jobs,1.23
+"Backlight 2, plain pipeline",Home,Means of Transportation,2.47
+"Backlight 2, plain pipeline",Home,People,6.17
+"Backlight 2, plain pipeline",Home,Places,0.0
+"Backlight 2, plain pipeline",Home,Pronouns,1.23
+"Backlight 2, plain pipeline",Home,Seasons,0.0
+"Backlight 2, plain pipeline",Home,Society,3.7
+"Backlight 2, plain pipeline",Jobs,Adjectives,0.0
+"Backlight 2, plain pipeline",Jobs,Animals,4.17
+"Backlight 2, plain pipeline",Jobs,Clothes,0.0
+"Backlight 2, plain pipeline",Jobs,Colours,20.83
+"Backlight 2, plain pipeline",Jobs,Days and Time,4.17
+"Backlight 2, plain pipeline",Jobs,Electronics,2.08
+"Backlight 2, plain pipeline",Jobs,Greetings,0.0
+"Backlight 2, plain pipeline",Jobs,Home,2.08
+"Backlight 2, plain pipeline",Jobs,Jobs,56.25
+"Backlight 2, plain pipeline",Jobs,Means of Transportation,0.0
+"Backlight 2, plain pipeline",Jobs,People,4.17
+"Backlight 2, plain pipeline",Jobs,Places,0.0
+"Backlight 2, plain pipeline",Jobs,Pronouns,0.0
+"Backlight 2, plain pipeline",Jobs,Seasons,4.17
+"Backlight 2, plain pipeline",Jobs,Society,2.08
+"Backlight 2, plain pipeline",Means of Transportation,Adjectives,5.56
+"Backlight 2, plain pipeline",Means of Transportation,Animals,0.0
+"Backlight 2, plain pipeline",Means of Transportation,Clothes,0.0
+"Backlight 2, plain pipeline",Means of Transportation,Colours,19.44
+"Backlight 2, plain pipeline",Means of Transportation,Days and Time,0.0
+"Backlight 2, plain pipeline",Means of Transportation,Electronics,0.0
+"Backlight 2, plain pipeline",Means of Transportation,Greetings,0.0
+"Backlight 2, plain pipeline",Means of Transportation,Home,0.0
+"Backlight 2, plain pipeline",Means of Transportation,Jobs,5.56
+"Backlight 2, plain pipeline",Means of Transportation,Means of Transportation,61.11
+"Backlight 2, plain pipeline",Means of Transportation,People,0.0
+"Backlight 2, plain pipeline",Means of Transportation,Places,0.0
+"Backlight 2, plain pipeline",Means of Transportation,Pronouns,2.78
+"Backlight 2, plain pipeline",Means of Transportation,Seasons,0.0
+"Backlight 2, plain pipeline",Means of Transportation,Society,5.56
+"Backlight 2, plain pipeline",People,Adjectives,6.93
+"Backlight 2, plain pipeline",People,Animals,0.99
+"Backlight 2, plain pipeline",People,Clothes,0.99
+"Backlight 2, plain pipeline",People,Colours,5.94
+"Backlight 2, plain pipeline",People,Days and Time,7.92
+"Backlight 2, plain pipeline",People,Electronics,0.0
+"Backlight 2, plain pipeline",People,Greetings,0.99
+"Backlight 2, plain pipeline",People,Home,1.98
+"Backlight 2, plain pipeline",People,Jobs,3.96
+"Backlight 2, plain pipeline",People,Means of Transportation,1.98
+"Backlight 2, plain pipeline",People,People,54.46
+"Backlight 2, plain pipeline",People,Places,4.95
+"Backlight 2, plain pipeline",People,Pronouns,0.99
+"Backlight 2, plain pipeline",People,Seasons,0.99
+"Backlight 2, plain pipeline",People,Society,6.93
+"Backlight 2, plain pipeline",Places,Adjectives,1.35
+"Backlight 2, plain pipeline",Places,Animals,4.05
+"Backlight 2, plain pipeline",Places,Clothes,1.35
+"Backlight 2, plain pipeline",Places,Colours,6.76
+"Backlight 2, plain pipeline",Places,Days and Time,2.7
+"Backlight 2, plain pipeline",Places,Electronics,1.35
+"Backlight 2, plain pipeline",Places,Greetings,1.35
+"Backlight 2, plain pipeline",Places,Home,6.76
+"Backlight 2, plain pipeline",Places,Jobs,6.76
+"Backlight 2, plain pipeline",Places,Means of Transportation,1.35
+"Backlight 2, plain pipeline",Places,People,6.76
+"Backlight 2, plain pipeline",Places,Places,51.35
+"Backlight 2, plain pipeline",Places,Pronouns,4.05
+"Backlight 2, plain pipeline",Places,Seasons,1.35
+"Backlight 2, plain pipeline",Places,Society,2.7
+"Backlight 2, plain pipeline",Pronouns,Adjectives,3.12
+"Backlight 2, plain pipeline",Pronouns,Animals,0.0
+"Backlight 2, plain pipeline",Pronouns,Clothes,0.0
+"Backlight 2, plain pipeline",Pronouns,Colours,15.62
+"Backlight 2, plain pipeline",Pronouns,Days and Time,3.12
+"Backlight 2, plain pipeline",Pronouns,Electronics,0.0
+"Backlight 2, plain pipeline",Pronouns,Greetings,3.12
+"Backlight 2, plain pipeline",Pronouns,Home,6.25
+"Backlight 2, plain pipeline",Pronouns,Jobs,3.12
+"Backlight 2, plain pipeline",Pronouns,Means of Transportation,3.12
+"Backlight 2, plain pipeline",Pronouns,People,0.0
+"Backlight 2, plain pipeline",Pronouns,Places,3.12
+"Backlight 2, plain pipeline",Pronouns,Pronouns,46.88
+"Backlight 2, plain pipeline",Pronouns,Seasons,0.0
+"Backlight 2, plain pipeline",Pronouns,Society,12.5
+"Backlight 2, plain pipeline",Seasons,Adjectives,5.56
+"Backlight 2, plain pipeline",Seasons,Animals,5.56
+"Backlight 2, plain pipeline",Seasons,Clothes,0.0
+"Backlight 2, plain pipeline",Seasons,Colours,22.22
+"Backlight 2, plain pipeline",Seasons,Days and Time,0.0
+"Backlight 2, plain pipeline",Seasons,Electronics,0.0
+"Backlight 2, plain pipeline",Seasons,Greetings,0.0
+"Backlight 2, plain pipeline",Seasons,Home,11.11
+"Backlight 2, plain pipeline",Seasons,Jobs,0.0
+"Backlight 2, plain pipeline",Seasons,Means of Transportation,5.56
+"Backlight 2, plain pipeline",Seasons,People,0.0
+"Backlight 2, plain pipeline",Seasons,Places,5.56
+"Backlight 2, plain pipeline",Seasons,Pronouns,0.0
+"Backlight 2, plain pipeline",Seasons,Seasons,44.44
+"Backlight 2, plain pipeline",Seasons,Society,0.0
+"Backlight 2, plain pipeline",Society,Adjectives,5.8
+"Backlight 2, plain pipeline",Society,Animals,2.9
+"Backlight 2, plain pipeline",Society,Clothes,2.9
+"Backlight 2, plain pipeline",Society,Colours,24.64
+"Backlight 2, plain pipeline",Society,Days and Time,4.35
+"Backlight 2, plain pipeline",Society,Electronics,0.0
+"Backlight 2, plain pipeline",Society,Greetings,0.0
+"Backlight 2, plain pipeline",Society,Home,5.8
+"Backlight 2, plain pipeline",Society,Jobs,2.9
+"Backlight 2, plain pipeline",Society,Means of Transportation,1.45
+"Backlight 2, plain pipeline",Society,People,4.35
+"Backlight 2, plain pipeline",Society,Places,2.9
+"Backlight 2, plain pipeline",Society,Pronouns,1.45
+"Backlight 2, plain pipeline",Society,Seasons,1.45
+"Backlight 2, plain pipeline",Society,Society,39.13
+"Backlight 2, IAKE-learn",Adjectives,Adjectives,83.78
+"Backlight 2, IAKE-learn",Adjectives,Animals,0.0
+"Backlight 2, IAKE-learn",Adjectives,Clothes,0.0
+"Backlight 2, IAKE-learn",Adjectives,Colours,0.68
+"Backlight 2, IAKE-learn",Adjectives,Days and Time,3.38
+"Backlight 2, IAKE-learn",Adjectives,Electronics,1.35
+"Backlight 2, IAKE-learn",Adjectives,Greetings,2.03
+"Backlight 2, IAKE-learn",Adjectives,Home,1.35
+"Backlight 2, IAKE-learn",Adjectives,Jobs,0.0
+"Backlight 2, IAKE-learn",Adjectives,Means of Transportation,0.0
+"Backlight 2, IAKE-learn",Adjectives,People,1.35
+"Backlight 2, IAKE-learn",Adjectives,Places,2.03
+"Backlight 2, IAKE-learn",Adjectives,Pronouns,0.68
+"Backlight 2, IAKE-learn",Adjectives,Seasons,0.0
+"Backlight 2, IAKE-learn",Adjectives,Society,3.38
+"Backlight 2, IAKE-learn",Animals,Adjectives,6.25
+"Backlight 2, IAKE-learn",Animals,Animals,81.25
+"Backlight 2, IAKE-learn",Animals,Clothes,0.0
+"Backlight 2, IAKE-learn",Animals,Colours,0.0
+"Backlight 2, IAKE-learn",Animals,Days and Time,0.0
+"Backlight 2, IAKE-learn",Animals,Electronics,0.0
+"Backlight 2, IAKE-learn",Animals,Greetings,0.0
+"Backlight 2, IAKE-learn",Animals,Home,6.25
+"Backlight 2, IAKE-learn",Animals,Jobs,3.12
+"Backlight 2, IAKE-learn",Animals,Means of Transportation,0.0
+"Backlight 2, IAKE-learn",Animals,People,0.0
+"Backlight 2, IAKE-learn",Animals,Places,3.12
+"Backlight 2, IAKE-learn",Animals,Pronouns,0.0
+"Backlight 2, IAKE-learn",Animals,Seasons,0.0
+"Backlight 2, IAKE-learn",Animals,Society,0.0
+"Backlight 2, IAKE-learn",Clothes,Adjectives,2.5
+"Backlight 2, IAKE-learn",Clothes,Animals,2.5
+"Backlight 2, IAKE-learn",Clothes,Clothes,82.5
+"Backlight 2, IAKE-learn",Clothes,Colours,2.5
+"Backlight 2, IAKE-learn",Clothes,Days and Time,0.0
+"Backlight 2, IAKE-learn",Clothes,Electronics,5.0
+"Backlight 2, IAKE-learn",Clothes,Greetings,0.0
+"Backlight 2, IAKE-learn",Clothes,Home,0.0
+"Backlight 2, IAKE-learn",Clothes,Jobs,0.0
+"Backlight 2, IAKE-learn",Clothes,Means of Transportation,2.5
+"Backlight 2, IAKE-learn",Clothes,People,0.0
+"Backlight 2, IAKE-learn",Clothes,Places,0.0
+"Backlight 2, IAKE-learn",Clothes,Pronouns,0.0
+"Backlight 2, IAKE-learn",Clothes,Seasons,2.5
+"Backlight 2, IAKE-learn",Clothes,Society,0.0
+"Backlight 2, IAKE-learn",Colours,Adjectives,0.0
+"Backlight 2, IAKE-learn",Colours,Animals,0.0
+"Backlight 2, IAKE-learn",Colours,Clothes,0.0
+"Backlight 2, IAKE-learn",Colours,Colours,61.36
+"Backlight 2, IAKE-learn",Colours,Days and Time,13.64
+"Backlight 2, IAKE-learn",Colours,Electronics,0.0
+"Backlight 2, IAKE-learn",Colours,Greetings,4.55
+"Backlight 2, IAKE-learn",Colours,Home,2.27
+"Backlight 2, IAKE-learn",Colours,Jobs,9.09
+"Backlight 2, IAKE-learn",Colours,Means of Transportation,2.27
+"Backlight 2, IAKE-learn",Colours,People,4.55
+"Backlight 2, IAKE-learn",Colours,Places,0.0
+"Backlight 2, IAKE-learn",Colours,Pronouns,2.27
+"Backlight 2, IAKE-learn",Colours,Seasons,0.0
+"Backlight 2, IAKE-learn",Colours,Society,0.0
+"Backlight 2, IAKE-learn",Days and Time,Adjectives,4.55
+"Backlight 2, IAKE-learn",Days and Time,Animals,0.0
+"Backlight 2, IAKE-learn",Days and Time,Clothes,0.0
+"Backlight 2, IAKE-learn",Days and Time,Colours,4.55
+"Backlight 2, IAKE-learn",Days and Time,Days and Time,63.64
+"Backlight 2, IAKE-learn",Days and Time,Electronics,4.55
+"Backlight 2, IAKE-learn",Days and Time,Greetings,4.55
+"Backlight 2, IAKE-learn",Days and Time,Home,4.55
+"Backlight 2, IAKE-learn",Days and Time,Jobs,0.0
+"Backlight 2, IAKE-learn",Days and Time,Means of Transportation,0.0
+"Backlight 2, IAKE-learn",Days and Time,People,9.09
+"Backlight 2, IAKE-learn",Days and Time,Places,4.55
+"Backlight 2, IAKE-learn",Days and Time,Pronouns,0.0
+"Backlight 2, IAKE-learn",Days and Time,Seasons,0.0
+"Backlight 2, IAKE-learn",Days and Time,Society,0.0
+"Backlight 2, IAKE-learn",Electronics,Adjectives,3.33
+"Backlight 2, IAKE-learn",Electronics,Animals,6.67
+"Backlight 2, IAKE-learn",Electronics,Clothes,0.0
+"Backlight 2, IAKE-learn",Electronics,Colours,0.0
+"Backlight 2, IAKE-learn",Electronics,Days and Time,3.33
+"Backlight 2, IAKE-learn",Electronics,Electronics,80.0
+"Backlight 2, IAKE-learn",Electronics,Greetings,3.33
+"Backlight 2, IAKE-learn",Electronics,Home,0.0
+"Backlight 2, IAKE-learn",Electronics,Jobs,0.0
+"Backlight 2, IAKE-learn",Electronics,Means of Transportation,0.0
+"Backlight 2, IAKE-learn",Electronics,People,0.0
+"Backlight 2, IAKE-learn",Electronics,Places,3.33
+"Backlight 2, IAKE-learn",Electronics,Pronouns,0.0
+"Backlight 2, IAKE-learn",Electronics,Seasons,0.0
+"Backlight 2, IAKE-learn",Electronics,Society,0.0
+"Backlight 2, IAKE-learn",Greetings,Adjectives,7.32
+"Backlight 2, IAKE-learn",Greetings,Animals,0.0
+"Backlight 2, IAKE-learn",Greetings,Clothes,0.0
+"Backlight 2, IAKE-learn",Greetings,Colours,2.44
+"Backlight 2, IAKE-learn",Greetings,Days and Time,2.44
+"Backlight 2, IAKE-learn",Greetings,Electronics,0.0
+"Backlight 2, IAKE-learn",Greetings,Greetings,75.61
+"Backlight 2, IAKE-learn",Greetings,Home,0.0
+"Backlight 2, IAKE-learn",Greetings,Jobs,2.44
+"Backlight 2, IAKE-learn",Greetings,Means of Transportation,2.44
+"Backlight 2, IAKE-learn",Greetings,People,2.44
+"Backlight 2, IAKE-learn",Greetings,Places,2.44
+"Backlight 2, IAKE-learn",Greetings,Pronouns,0.0
+"Backlight 2, IAKE-learn",Greetings,Seasons,0.0
+"Backlight 2, IAKE-learn",Greetings,Society,2.44
+"Backlight 2, IAKE-learn",Home,Adjectives,3.7
+"Backlight 2, IAKE-learn",Home,Animals,2.47
+"Backlight 2, IAKE-learn",Home,Clothes,3.7
+"Backlight 2, IAKE-learn",Home,Colours,2.47
+"Backlight 2, IAKE-learn",Home,Days and Time,4.94
+"Backlight 2, IAKE-learn",Home,Electronics,0.0
+"Backlight 2, IAKE-learn",Home,Greetings,2.47
+"Backlight 2, IAKE-learn",Home,Home,67.9
+"Backlight 2, IAKE-learn",Home,Jobs,2.47
+"Backlight 2, IAKE-learn",Home,Means of Transportation,1.23
+"Backlight 2, IAKE-learn",Home,People,0.0
+"Backlight 2, IAKE-learn",Home,Places,3.7
+"Backlight 2, IAKE-learn",Home,Pronouns,1.23
+"Backlight 2, IAKE-learn",Home,Seasons,0.0
+"Backlight 2, IAKE-learn",Home,Society,3.7
+"Backlight 2, IAKE-learn",Jobs,Adjectives,0.0
+"Backlight 2, IAKE-learn",Jobs,Animals,4.17
+"Backlight 2, IAKE-learn",Jobs,Clothes,0.0
+"Backlight 2, IAKE-learn",Jobs,Colours,2.08
+"Backlight 2, IAKE-learn",Jobs,Days and Time,0.0
+"Backlight 2, IAKE-learn",Jobs,Electronics,0.0
+"Backlight 2, IAKE-learn",Jobs,Greetings,0.0
+"Backlight 2, IAKE-learn",Jobs,Home,6.25
+"Backlight 2, IAKE-learn",Jobs,Jobs,81.25
+"Backlight 2, IAKE-learn",Jobs,Means of Transportation,0.0
+"Backlight 2, IAKE-learn",Jobs,People,2.08
+"Backlight 2, IAKE-learn",Jobs,Places,0.0
+"Backlight 2, IAKE-learn",Jobs,Pronouns,0.0
+"Backlight 2, IAKE-learn",Jobs,Seasons,0.0
+"Backlight 2, IAKE-learn",Jobs,Society,4.17
+"Backlight 2, IAKE-learn",Means of Transportation,Adjectives,2.78
+"Backlight 2, IAKE-learn",Means of Transportation,Animals,0.0
+"Backlight 2, IAKE-learn",Means of Transportation,Clothes,0.0
+"Backlight 2, IAKE-learn",Means of Transportation,Colours,5.56
+"Backlight 2, IAKE-learn",Means of Transportation,Days and Time,0.0
+"Backlight 2, IAKE-learn",Means of Transportation,Electronics,0.0
+"Backlight 2, IAKE-learn",Means of Transportation,Greetings,2.78
+"Backlight 2, IAKE-learn",Means of Transportation,Home,0.0
+"Backlight 2, IAKE-learn",Means of Transportation,Jobs,2.78
+"Backlight 2, IAKE-learn",Means of Transportation,Means of Transportation,83.33
+"Backlight 2, IAKE-learn",Means of Transportation,People,0.0
+"Backlight 2, IAKE-learn",Means of Transportation,Places,2.78
+"Backlight 2, IAKE-learn",Means of Transportation,Pronouns,0.0
+"Backlight 2, IAKE-learn",Means of Transportation,Seasons,0.0
+"Backlight 2, IAKE-learn",Means of Transportation,Society,0.0
+"Backlight 2, IAKE-learn",People,Adjectives,2.97
+"Backlight 2, IAKE-learn",People,Animals,0.99
+"Backlight 2, IAKE-learn",People,Clothes,0.0
+"Backlight 2, IAKE-learn",People,Colours,2.97
+"Backlight 2, IAKE-learn",People,Days and Time,1.98
+"Backlight 2, IAKE-learn",People,Electronics,0.0
+"Backlight 2, IAKE-learn",People,Greetings,0.0
+"Backlight 2, IAKE-learn",People,Home,1.98
+"Backlight 2, IAKE-learn",People,Jobs,0.99
+"Backlight 2, IAKE-learn",People,Means of Transportation,0.99
+"Backlight 2, IAKE-learn",People,People,85.15
+"Backlight 2, IAKE-learn",People,Places,1.98
+"Backlight 2, IAKE-learn",People,Pronouns,0.0
+"Backlight 2, IAKE-learn",People,Seasons,0.0
+"Backlight 2, IAKE-learn",People,Society,0.0
+"Backlight 2, IAKE-learn",Places,Adjectives,2.7
+"Backlight 2, IAKE-learn",Places,Animals,1.35
+"Backlight 2, IAKE-learn",Places,Clothes,1.35
+"Backlight 2, IAKE-learn",Places,Colours,0.0
+"Backlight 2, IAKE-learn",Places,Days and Time,2.7
+"Backlight 2, IAKE-learn",Places,Electronics,0.0
+"Backlight 2, IAKE-learn",Places,Greetings,1.35
+"Backlight 2, IAKE-learn",Places,Home,2.7
+"Backlight 2, IAKE-learn",Places,Jobs,0.0
+"Backlight 2, IAKE-learn",Places,Means of Transportation,0.0
+"Backlight 2, IAKE-learn",Places,People,1.35
+"Backlight 2, IAKE-learn",Places,Places,83.78
+"Backlight 2, IAKE-learn",Places,Pronouns,2.7
+"Backlight 2, IAKE-learn",Places,Seasons,0.0
+"Backlight 2, IAKE-learn",Places,Society,0.0
+"Backlight 2, IAKE-learn",Pronouns,Adjectives,15.62
+"Backlight 2, IAKE-learn",Pronouns,Animals,0.0
+"Backlight 2, IAKE-learn",Pronouns,Clothes,0.0
+"Backlight 2, IAKE-learn",Pronouns,Colours,3.12
+"Backlight 2, IAKE-learn",Pronouns,Days and Time,0.0
+"Backlight 2, IAKE-learn",Pronouns,Electronics,3.12
+"Backlight 2, IAKE-learn",Pronouns,Greetings,0.0
+"Backlight 2, IAKE-learn",Pronouns,Home,0.0
+"Backlight 2, IAKE-learn",Pronouns,Jobs,0.0
+"Backlight 2, IAKE-learn",Pronouns,Means of Transportation,0.0
+"Backlight 2, IAKE-learn",Pronouns,People,6.25
+"Backlight 2, IAKE-learn",Pronouns,Places,0.0
+"Backlight 2, IAKE-learn",Pronouns,Pronouns,68.75
+"Backlight 2, IAKE-learn",Pronouns,Seasons,0.0
+"Backlight 2, IAKE-learn",Pronouns,Society,3.12
+"Backlight 2, IAKE-learn",Seasons,Adjectives,11.11
+"Backlight 2, IAKE-learn",Seasons,Animals,0.0
+"Backlight 2, IAKE-learn",Seasons,Clothes,0.0
+"Backlight 2, IAKE-learn",Seasons,Colours,0.0
+"Backlight 2, IAKE-learn",Seasons,Days and Time,0.0
+"Backlight 2, IAKE-learn",Seasons,Electronics,5.56
+"Backlight 2, IAKE-learn",Seasons,Greetings,0.0
+"Backlight 2, IAKE-learn",Seasons,Home,0.0
+"Backlight 2, IAKE-learn",Seasons,Jobs,5.56
+"Backlight 2, IAKE-learn",Seasons,Means of Transportation,0.0
+"Backlight 2, IAKE-learn",Seasons,People,0.0
+"Backlight 2, IAKE-learn",Seasons,Places,0.0
+"Backlight 2, IAKE-learn",Seasons,Pronouns,0.0
+"Backlight 2, IAKE-learn",Seasons,Seasons,72.22
+"Backlight 2, IAKE-learn",Seasons,Society,5.56
+"Backlight 2, IAKE-learn",Society,Adjectives,4.35
+"Backlight 2, IAKE-learn",Society,Animals,0.0
+"Backlight 2, IAKE-learn",Society,Clothes,5.8
+"Backlight 2, IAKE-learn",Society,Colours,2.9
+"Backlight 2, IAKE-learn",Society,Days and Time,1.45
+"Backlight 2, IAKE-learn",Society,Electronics,0.0
+"Backlight 2, IAKE-learn",Society,Greetings,0.0
+"Backlight 2, IAKE-learn",Society,Home,5.8
+"Backlight 2, IAKE-learn",Society,Jobs,1.45
+"Backlight 2, IAKE-learn",Society,Means of Transportation,2.9
+"Backlight 2, IAKE-learn",Society,People,2.9
+"Backlight 2, IAKE-learn",Society,Places,4.35
+"Backlight 2, IAKE-learn",Society,Pronouns,0.0
+"Backlight 2, IAKE-learn",Society,Seasons,1.45
+"Backlight 2, IAKE-learn",Society,Society,66.67

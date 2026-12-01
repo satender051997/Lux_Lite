@@ -1,0 +1,22 @@
+lighting,front_end,clean,sev1,sev2,sev3
+Low light,None (plain),88.88,82.52,63.21,24.43
+Low light,γ + CLAHE,87.79,76.14,56.38,9.39
+Low light,Zero-DCE++,87.92,80.63,58.77,8.39
+Low light,IAKE v1,88.55,81.42,57.06,9.39
+Low light,IAKE-safe,88.95,83.15,63.3,24.65
+Low light,IAKE-route,88.62,83.15,63.3,24.65
+Low light,IAKE-learn,88.56,83.11,63.64,25.51
+Over-exposure,None (plain),88.88,86.22,83.19,77.23
+Over-exposure,γ + CLAHE,87.79,83.91,81.51,73.07
+Over-exposure,Zero-DCE++,87.92,86.18,82.77,74.53
+Over-exposure,IAKE v1,88.55,86.89,84.25,77.43
+Over-exposure,IAKE-safe,88.95,87.12,84.4,77.27
+Over-exposure,IAKE-route,88.62,85.52,83.18,75.83
+Over-exposure,IAKE-learn,88.56,86.98,84.7,77.66
+Backlight,None (plain),88.88,74.9,40.35,4.0
+Backlight,γ + CLAHE,87.79,81.66,68.3,21.45
+Backlight,Zero-DCE++,87.92,65.46,25.71,1.12
+Backlight,IAKE v1,88.55,78.5,48.13,5.89
+Backlight,IAKE-safe,88.95,77.4,45.69,4.42
+Backlight,IAKE-route,88.62,82.3,68.61,21.51
+Backlight,IAKE-learn,88.56,81.94,68.55,21.47

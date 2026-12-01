@@ -1,0 +1,14 @@
+[made] S1_training_curves
+S2 recognisers: A1, A6, HWGATEL, STGCN, TRF
+[made] S2_accuracy_severity
+[made] S3_confusion_category
+[made] S4_confusion_full
+micro-average AUC, Clean, plain: 0.9966; top-1 87.75%, top-5 97.55%
+micro-average AUC, Bad light, plain: 0.9623; top-1 61.60%, top-5 75.76%
+micro-average AUC, Bad light, IAKE-learn: 0.9726; top-1 67.13%, top-5 82.82%
+[made] S5_roc_topk
+joint-reliability AUC, Learned reliability (gate): 0.7793 (pooled over 9 degraded conditions)
+joint-reliability AUC, MediaPipe hand score: 0.6890 (pooled over 9 degraded conditions)
+[made] S6_roc_gate
+[made] S7_examples
+example video: Adjectives_10_Mean_MVI_9593 (mean), frame 0
