@@ -1,13 +1,5 @@
 # Seeing Hands in Bad Light
 
-Code for the paper **"Seeing hands in bad light: a lighting-robustness benchmark and illumination-adaptive
-keypoint extraction for Indian Sign Language recognition"** (submitted).
-
-Satender Singh and Priyanka Mathur (corresponding author), Manipal University Jaipur, India.
-
-<!-- After the first Zenodo release, replace the DOI below and uncomment:
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
--->
 
 ## What this repository contains
 
@@ -26,27 +18,6 @@ Satender Singh and Priyanka Mathur (corresponding author), Manipal University Ja
 
   Both routers are calibrated on the validation split only; the test set was used once.
 
-## Main results
-
-Official INCLUDE split (262 signs), top-1 accuracy (%), mean of three seeds. "Bad light" is the mean over the
-nine INCLUDE-Lux conditions.
-
-| Recogniser | Clean | Bad light, plain | Bad light, IAKE-learn |
-|---|---|---|---|
-| A0 (clean-trained) | 92.77 | 45.61 | 52.17 |
-| A1 (degradation augmentation) | 90.32 | 60.73 | 67.04 |
-| Transformer | 93.14 | 60.22 | 66.98 |
-| ST-GCN | 87.09 | 61.13 | 67.17 |
-| HWGATE, clean-trained (our pipeline) | 92.77 | 50.28 | 56.98 |
-| HWGATE + degradation augmentation | 86.07 | 56.25 | 63.07 |
-
-- IAKE-learn raises bad-light accuracy of all seven recognisers tested by 6.0 to 6.8 points, with clean-video
-  changes between -0.9 and +0.3 points; significant in 21 of 21 runs (per-seed McNemar tests).
-- HWGATE was not used to calibrate either router, so it also tests transfer to an unseen recogniser.
-- Always-on enhancement does not work: Zero-DCE++ lowers bad-light accuracy by 4.9 to 6.7 points.
-
-The HWGATE numbers come from our keypoint pipeline and training schedule. They are not a reproduction of the
-published 98.28% (Patra et al., 2025), which uses MediaPipe Holistic and pre-training on 40,033 further videos.
 
 ## Repository layout
 
@@ -63,10 +34,6 @@ published 98.28% (Patra et al., 2025), which uses MediaPipe Holistic and pre-tra
 | `run_official.py`, `run_iake.py`, `route_iake.py`, `heldout_route.py` | Experiment pipelines |
 | `evaluate.py`, `analyze_failures.py`, `gate_analysis.py`, `fewshot.py` | Evaluation, failure analysis, ablation analyses |
 | `make_extra_figures.py` | Training curves, accuracy vs severity, confusion matrices, ROC / top-k, example frames |
-| `paper/` | `data.py` (every number in the paper, with its source report), `tables.py`, `make_figs.py` |
-| `results_summary/` | Result reports and CSVs behind the paper's tables, the calibrated IAKE-learn router and the chosen rule thresholds |
-| `docs/` | Supplementary Material (PDF), step-by-step Windows / VS Code guide, development notes |
-| `RECORDING_PROTOCOL.md`, `run_real.py` | Protocol and scripts for a real-lighting test set (future work) |
 
 ## Setup
 
@@ -113,7 +80,7 @@ paper are in `results_summary/`. Rebuild the paper's tables and figures with
 
 ## Limitations
 
-- INCLUDE-Lux is synthetic. A real-lighting test set is future work (`RECORDING_PROTOCOL.md`).
+- INCLUDE-Lux is synthetic. A real-lighting test set is future work.
 - Both routers were calibrated on the same three lighting types as the test set; IAKE-safe needs no calibration.
 - One pose estimator (MediaPipe Tasks) and one dataset (INCLUDE); the keypoints exclude the face.
 - INCLUDE does not release signer identities, so no claim of signer independence is made.
@@ -135,4 +102,4 @@ publication).
 
 ## Contact
 
-Priyanka Mathur (corresponding author): priyanka.mathur@jaipur.manipal.edu
+Satender Singh. Email: Satender051997@gmail.com
