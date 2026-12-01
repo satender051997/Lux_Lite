@@ -1,120 +1,138 @@
-# LUX-Hand Lite
+# Seeing Hands in Bad Light
 
-Illumination-robust, hand-pose-based Indian Sign Language recognition on INCLUDE, built to be
-trained and evaluated in two days.
+Code for the paper **"Seeing hands in bad light: a lighting-robustness benchmark and illumination-adaptive
+keypoint extraction for Indian Sign Language recognition"** (submitted).
 
-## What the model does
+Satender Singh and Priyanka Mathur (corresponding author), Manipal University Jaipur, India.
 
-MediaPipe hand + upper-body keypoints are extracted from each video, both from the clean video and
-from copies degraded with three lighting corruptions (low light, over-exposure, backlight) at three
-severities (**INCLUDE-Lux**). The model then learns which joints to trust and repairs the rest.
+<!-- After the first Zenodo release, replace the DOI below and uncomment:
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+-->
 
-| Component | Flag | File | Idea taken from |
+## What this repository contains
+
+- **INCLUDE-Lux**: a lighting-robustness benchmark for skeleton-based Indian Sign Language (ISL) recognition.
+  It re-renders the official INCLUDE split under low light, over-exposure and backlight, each at three
+  severities, with a camera model in linear light (sensor noise, clipping, veiling glare) and deterministic
+  per-video parameters. Test videos are rendered under all ten conditions; training and validation videos
+  get one degraded copy each for augmentation.
+- **IAKE** (Illumination-Adaptive Keypoint Extraction): a front end between the camera and the pose
+  estimator. It changes neither the pose estimator (MediaPipe) nor the recogniser and needs no retraining.
+  - **IAKE-safe** keeps the plain pipeline's output wherever a hand is found and recovers missing hands from
+    enhanced copies of the frame, so it never detects fewer hands than the plain pipeline.
+  - **IAKE-route** sends a video to full-frame enhancement when a three-threshold rule on its lighting
+    statistics fires.
+  - **IAKE-learn** replaces the rule with a gradient-boosted router that predicts the accuracy gain.
+
+  Both routers are calibrated on the validation split only; the test set was used once.
+
+## Main results
+
+Official INCLUDE split (262 signs), top-1 accuracy (%), mean of three seeds. "Bad light" is the mean over the
+nine INCLUDE-Lux conditions.
+
+| Recogniser | Clean | Bad light, plain | Bad light, IAKE-learn |
 |---|---|---|---|
-| Part-based ST-GCN + temporal transformer encoder | (always) | `luxhand/models.py` | Uni-Sign part-wise pose encoding (ICLR 2025) |
-| **ICRG** illumination-conditioned joint reliability gate | `--gate` | `ReliabilityGate` | Uni-Sign score-aware sampling, extended to per-joint learned reliability |
-| Privileged reliability targets from clean/degraded pairs | `--gate_sup` | `train.py` | ExLPose (CVPR 2023) privileged well-lit supervision |
-| **RMKC** reliability-guided keypoint completion | `--complete` | `KeypointCompletion` | SignBERT+ masked hand modelling, with illumination-like kinematic masks |
-| **LPD** lighting-privileged distillation | `--distill` | `train.py` | ExLPose LUPI teacher-student, moved to sequence level |
-| Illumination FiLM | `--film` | `LuxHand` | FiLM conditioning |
-| **Reliability-weighted part prototypes** (few-shot) | – | `fewshot.py` | Prototypical Networks (Snell et al. 2017) |
+| A0 (clean-trained) | 92.77 | 45.61 | 52.17 |
+| A1 (degradation augmentation) | 90.32 | 60.73 | 67.04 |
+| Transformer | 93.14 | 60.22 | 66.98 |
+| ST-GCN | 87.09 | 61.13 | 67.17 |
+| HWGATE, clean-trained (our pipeline) | 92.77 | 50.28 | 56.98 |
+| HWGATE + degradation augmentation | 86.07 | 56.25 | 63.07 |
 
-## Hardware and time
+- IAKE-learn raises bad-light accuracy of all seven recognisers tested by 6.0 to 6.8 points, with clean-video
+  changes between -0.9 and +0.3 points; significant in 21 of 21 runs (per-seed McNemar tests).
+- HWGATE was not used to calibrate either router, so it also tests transfer to an unseen recogniser.
+- Always-on enhancement does not work: Zero-DCE++ lowers bad-light accuracy by 4.9 to 6.7 points.
 
-Planned for one NVIDIA GPU (RTX 3060 or better) and a CPU with 8+ cores.
+The HWGATE numbers come from our keypoint pipeline and training schedule. They are not a reproduction of the
+published 98.28% (Patra et al., 2025), which uses MediaPipe Holistic and pre-training on 40,033 further videos.
 
-| Step | Rough time |
+## Repository layout
+
+| Path | Contents |
 |---|---|
-| Keypoint extraction, full INCLUDE, 8 CPU workers | 6–12 h (overnight). INCLUDE-50 alone: ~1–2 h |
-| One training run (80 epochs) on GPU | ~5–15 min |
-| All of Day 2 (≈33 runs incl. 3 seeds, baselines, few-shot) | ~4–8 h |
-
-Without a GPU, training also works on CPU but is roughly 10–30× slower: use `SEEDS=0` and fewer epochs.
-Measure the real speed on your machine with the first run and adjust.
+| `luxhand/degrade.py` | INCLUDE-Lux corruption model (low light, over-exposure, backlight) |
+| `luxhand/enhance.py` | Enhancement operators, lighting descriptor, IAKE-safe |
+| `luxhand/route.py` | IAKE-route rules |
+| `learned_route.py` | IAKE-learn router (calibration on validation, held-out lighting test) |
+| `luxhand/models.py`, `train.py` | Project recognisers (A0-A6, BiLSTM, Transformer, ST-GCN) |
+| `luxhand/hwgate/`, `train_hwgate.py`, `run_hwgate.py` | HWGATE network and data transforms from the authors' code (MIT licence, see `LICENSE_HWGATE.txt`) and our training script |
+| `scripts/extract.py` | MediaPipe Tasks keypoint extraction, plain or with IAKE / enhancement |
+| `scripts/official_split.py`, `official_split/` | Official INCLUDE train/val/test lists (from AI4Bharat, MIT licence) |
+| `run_official.py`, `run_iake.py`, `route_iake.py`, `heldout_route.py` | Experiment pipelines |
+| `evaluate.py`, `analyze_failures.py`, `gate_analysis.py`, `fewshot.py` | Evaluation, failure analysis, ablation analyses |
+| `make_extra_figures.py` | Training curves, accuracy vs severity, confusion matrices, ROC / top-k, example frames |
+| `paper/` | `data.py` (every number in the paper, with its source report), `tables.py`, `make_figs.py` |
+| `results_summary/` | Result reports and CSVs behind the paper's tables, the calibrated IAKE-learn router and the chosen rule thresholds |
+| `docs/` | Supplementary Material (PDF), step-by-step Windows / VS Code guide, development notes |
+| `RECORDING_PROTOCOL.md`, `run_real.py` | Protocol and scripts for a real-lighting test set (future work) |
 
 ## Setup
 
-**Beginners: follow `GUIDE_VSCODE.md` step by step.** It covers Python, VS Code, the GPU version of
-PyTorch, a 15-minute test run, Day 1, Day 2 and troubleshooting.
-
-Short version (any OS):
+Python 3.10 or 3.11; one NVIDIA GPU recommended for training (keypoint extraction runs on the CPU).
 
 ```bash
-# install the CUDA build of PyTorch first (command from pytorch.org), then:
-pip install -r requirements.txt
-python download_models.py
-python setup_check.py                                   # checks GPU and recommends --bs
-python run_day1.py --include_root /path/to/INCLUDE      # Day 1 (overnight)
-python run_day2.py --bs 64                              # Day 2
+pip install -r requirements.txt          # install the CUDA build of PyTorch first if you have a GPU
+python download_models.py                # MediaPipe model files and Zero-DCE++ weights
+python setup_check.py                    # checks libraries and GPU
 ```
-The `.sh` scripts do the same on Linux; the `.py` runners work everywhere, including Windows.
 
-Download INCLUDE (Sridhar et al., ACM MM 2020; hosted on Zenodo) and unzip all categories into one
-folder, so the layout is `INCLUDE/<Category>/<N. word>/<video>.MOV`.
+Download INCLUDE from its authors ([Zenodo record 4010759](https://zenodo.org/records/4010759)) and unzip all
+categories into one folder (`INCLUDE/<Category>/<N. word>/<video>.MOV`). The videos, extracted keypoints and
+model checkpoints are not redistributed here. Beginners can follow `docs/GUIDE_VSCODE.md`.
 
-## Day 1: data
+## Reproducing the paper
+
+Every step is resumable: if it stops, run the same command again.
 
 ```bash
-python run_day1.py --include_root /path/to/INCLUDE
+# 1. Keypoints, project recognisers (3 seeds), failure analysis and ablation on the official split
+python run_official.py --include_root /path/to/INCLUDE
+
+# 2. IAKE v1 / IAKE-safe / always-on baselines on the test split
+python run_iake.py --methods iake,iake_safe,gamma_clahe,zerodce
+
+# 3. IAKE-route: rule chosen on validation, applied once to test; held-out lighting test
+python route_iake.py
+python heldout_route.py
+
+# 4. HWGATE (600 epochs, batch 32, warm-up + cosine; clean-trained and degradation-trained)
+python run_hwgate.py --long
+
+# 5. IAKE-learn: learned router, test evaluation and held-out lighting test
+python learned_route.py
+
+# 6. Extra figures (training curves, confusion matrices, ROC / top-k, example frames)
+python make_extra_figures.py --include_root /path/to/INCLUDE
 ```
 
-This builds `data/index.csv`, extracts keypoints (resumable, so you can stop and restart), runs the
-failure analysis and makes the few-shot class split.
+Reports are written to `results/` (for example `results/route/learned_report.md`); the versions used in the
+paper are in `results_summary/`. Rebuild the paper's tables and figures with
+`python paper/tables.py out_tables` and `python paper/make_figs.py out_figs`.
 
-**Use the official INCLUDE split** if you have its train/test file lists, because published SOTA
-numbers use it. Convert them to text files with one relative video path per line and add
-`--train_list train.txt --test_list test.txt` to `make_index.py` in `run_day1.sh`. Without them a
-seeded stratified split is used; say so in the paper.
+## Limitations
 
-For a quick first check, put the INCLUDE-50 words in `data/include50_classes.txt` and run
-`SUBSET=include50 bash run_day1.sh`.
+- INCLUDE-Lux is synthetic. A real-lighting test set is future work (`RECORDING_PROTOCOL.md`).
+- Both routers were calibrated on the same three lighting types as the test set; IAKE-safe needs no calibration.
+- One pose estimator (MediaPipe Tasks) and one dataset (INCLUDE); the keypoints exclude the face.
+- INCLUDE does not release signer identities, so no claim of signer independence is made.
 
-**Check before Day 2:** open `results/failure_analysis/summary.csv` and the figure. If hand detection
-barely drops under the degraded conditions, the problem is weaker than expected; decide on that
-before training.
+## Privacy
 
-## Day 2: training and evaluation
+Do not publish raw INCLUDE frames. Example frames in the paper have the signer's face blurred.
 
-```bash
-python run_day2.py --bs 64          # options: --seeds 0,1,2 --epochs 80 --part ablation --quick
-```
+## Licence
 
-Outputs:
+Code in this repository: MIT licence (see `LICENSE`). Third-party parts keep their own licences:
+HWGATE code (`luxhand/hwgate/LICENSE_HWGATE.txt`) and the INCLUDE split lists
+(`official_split/LICENSE_AI4Bharat_INCLUDE.txt`). The INCLUDE videos are subject to their authors' licence.
 
-| File | Paper use |
-|---|---|
-| `results/failure_analysis/` | Analysis section: how lighting breaks hand pose |
-| `results/table.md` | Ablation table (A0–A6) and SOTA table (BiLSTM, Transformer, ST-GCN vs full) |
-| `results/mcnemar_A6_vs_A1.txt` | Significance of the gain over the augmentation-only control |
-| `results/gate_analysis/` | Learned reliability vs MediaPipe score: evidence for the silent-failure claim |
-| `results/fewshot.csv` | Cross-illumination few-shot table (proto vs rw_proto, 5/10-way, 1/5-shot) |
-| `runs/*/history.json` | Training curves, parameters, training time |
+## Citation
 
-## Ablation ladder
+If you use this code or INCLUDE-Lux, please cite the paper (see `CITATION.cff`; details will be updated on
+publication).
 
-| ID | Adds | Question it answers |
-|---|---|---|
-| A0 | clean-only training | How bad is the problem? (also the distillation teacher) |
-| A1 | paired degraded augmentation | **Is it just augmentation?** Every later gain is measured against A1 |
-| A2 | reliability gate | Does learned joint trust help? |
-| A3 | privileged reliability targets | Does supervising the gate with clean pairs help? |
-| A4 | keypoint completion | Does repairing untrusted joints help? |
-| A5 | lighting-privileged distillation | Does the clean teacher help? |
-| A6 | illumination FiLM (full model) | Does lighting conditioning help? |
+## Contact
 
-## Things to report honestly
-
-- MediaPipe gives one detection score per hand, not per joint. Per-joint reliability comes from the
-  gate (temporal dynamics + lighting + privileged targets). Say this in the method section.
-- The degradations are synthetic. Validate that the resulting keypoint failures look like real
-  ones (the failure analysis helps), and add a small real-lighting test set if you can.
-- The ST-GCN / LSTM / Transformer baselines are re-implementations trained on the same keypoints
-  and data; for published RGB methods, quote their reported clean numbers and label them as reported.
-- Keypoints are extracted at half frame rate (`--stride 2`) and frames are resized to 640 px width.
-
-## Test without INCLUDE
-
-```bash
-python tests/make_synthetic.py --out /tmp/lux_synth
-python train.py --index /tmp/lux_synth/index.csv --kp /tmp/lux_synth/kp --out /tmp/run --epochs 3 --gate --gate_sup --complete
-```
+Priyanka Mathur (corresponding author): priyanka.mathur@jaipur.manipal.edu
